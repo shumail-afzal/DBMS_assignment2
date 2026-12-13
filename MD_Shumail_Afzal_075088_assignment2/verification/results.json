@@ -1,0 +1,45 @@
+{
+  "total": 600,
+  "delivered": 512,
+  "revenue": 1349100,
+  "status": {
+    "Delivered": 512,
+    "Cancelled": 88
+  },
+  "monthly": {
+    "2026-01": 236600,
+    "2026-02": 198300,
+    "2026-03": 226000,
+    "2026-04": 246100,
+    "2026-05": 228100,
+    "2026-06": 214000
+  },
+  "category": {
+    "Electronics": 303800,
+    "Beauty": 360600,
+    "Fashion": 348000,
+    "Home": 336700
+  },
+  "city": {
+    "Delhi": {
+      "delivered": 122,
+      "late": 55,
+      "late_pct": 45.08
+    },
+    "Bengaluru": {
+      "delivered": 134,
+      "late": 57,
+      "late_pct": 42.54
+    },
+    "Pune": {
+      "delivered": 120,
+      "late": 52,
+      "late_pct": 43.33
+    },
+    "Mumbai": {
+      "delivered": 136,
+      "late": 64,
+      "late_pct": 47.06
+    }
+  }
+}

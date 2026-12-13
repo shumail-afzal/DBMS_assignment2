@@ -1,0 +1,102 @@
+{
+  "total": 600,
+  "delivered": 512,
+  "cancelled": 88,
+  "late": 228,
+  "revenue": 1349100,
+  "cancelled_value": 212700,
+  "city_delay": [
+    {
+      "_id": "Mumbai",
+      "delivered": 136,
+      "late": 64,
+      "late_pct": 47.05882352941177,
+      "avg_days": 4.992647058823529
+    },
+    {
+      "_id": "Delhi",
+      "delivered": 122,
+      "late": 55,
+      "late_pct": 45.08196721311475,
+      "avg_days": 5.073770491803279
+    },
+    {
+      "_id": "Pune",
+      "delivered": 120,
+      "late": 52,
+      "late_pct": 43.333333333333336,
+      "avg_days": 5.2
+    },
+    {
+      "_id": "Bengaluru",
+      "delivered": 134,
+      "late": 57,
+      "late_pct": 42.53731343283582,
+      "avg_days": 5.022388059701493
+    }
+  ],
+  "category_performance": [
+    {
+      "_id": "Beauty",
+      "orders": 157,
+      "delivered": 135,
+      "cancelled": 22,
+      "cancel_pct": 14.012738853503185,
+      "revenue": 360600,
+      "cancelled_value": 54100
+    },
+    {
+      "_id": "Fashion",
+      "orders": 151,
+      "delivered": 129,
+      "cancelled": 22,
+      "cancel_pct": 14.56953642384106,
+      "revenue": 348000,
+      "cancelled_value": 56500
+    },
+    {
+      "_id": "Home",
+      "orders": 151,
+      "delivered": 127,
+      "cancelled": 24,
+      "cancel_pct": 15.894039735099337,
+      "revenue": 336700,
+      "cancelled_value": 57900
+    },
+    {
+      "_id": "Electronics",
+      "orders": 141,
+      "delivered": 121,
+      "cancelled": 20,
+      "cancel_pct": 14.184397163120567,
+      "revenue": 303800,
+      "cancelled_value": 44200
+    }
+  ],
+  "monthly_sales": [
+    {
+      "_id": "2026-01",
+      "revenue": 236600
+    },
+    {
+      "_id": "2026-02",
+      "revenue": 198300
+    },
+    {
+      "_id": "2026-03",
+      "revenue": 226000
+    },
+    {
+      "_id": "2026-04",
+      "revenue": 246100
+    },
+    {
+      "_id": "2026-05",
+      "revenue": 228100
+    },
+    {
+      "_id": "2026-06",
+      "revenue": 214000
+    }
+  ]
+}

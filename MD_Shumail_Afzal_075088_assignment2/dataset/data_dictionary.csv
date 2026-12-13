@@ -1,0 +1,9 @@
+Field,BSON type,Meaning / validation
+order_id,int,Unique order identifier; positive
+order_date,date,"Order date, UTC; Jan-Jun 2026"
+city,string,"Delhi, Mumbai, Bengaluru, Pune"
+category,string,"Electronics, Fashion, Home, Beauty"
+order_amount,double,"Gross order value, INR; positive"
+status,string,Delivered or Cancelled
+promised_days,int,"Promised delivery duration, 3-6 days"
+actual_days,int/null,"Actual duration, 1-9 days; null if cancelled"
